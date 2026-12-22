@@ -26,6 +26,7 @@ I am a passionate **Flutter &amp; Mobile App Developer** dedicated to transformi
 ---
 
 ### 🌐 Connect With Me | تواصل معي
+- 📧 **Email:** [akramalzabadi@gmail.com](mailto:akramalzabadi@gmail.com)
 - 💼 **LinkedIn:** [Akram Hesham Mohiuddin Alzabadi](https://www.linkedin.com/in/akram-hesham-mohiuddin-alzabadi-b617a7439/)
 - 💻 **GitHub:** [Akram-Alzabadi](https://github.com/Akram-Alzabadi)
 - 📍 **Location:** Ibb, Yemen
