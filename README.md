@@ -19,9 +19,9 @@ I am a passionate **Flutter &amp; Mobile App Developer** dedicated to transformi
 
 ### 🛠️ Tech Stack &amp; Tools | المهارات والتقنيات
 - **Mobile Development:** Flutter, Dart, Android, iOS, Material Design, Responsive UI/UX
-- **Programming Languages:** Dart, Java, C++, Python, SQL
+- **Programming Languages:** Dart, C#, C++, Python, SQL
 - **Backend &amp; Databases:** Firebase, RESTful APIs, JSON, SQLite
-- **Tools &amp; Version Control:** Git, GitHub, Android Studio, VS Code, Postman
+- **Tools &amp; Version Control:** Git, GitHub, Android Studio, VS Code
 
 ---
 
