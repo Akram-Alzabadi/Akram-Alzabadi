@@ -1,6 +1,5 @@
 <div align="center">
   <h1>Hi there, I'm Akram Hesham Mohiuddin Alzabadi 👋</h1>
-  <h3>أكرم هشام محي الدين الزبادي</h3>
   <p><b>Flutter &amp; Mobile App Developer | مطور تطبيقات الهواتف الذكية</b></p>
   <p><i>Building fast, scalable, and user-centric mobile applications for iOS &amp; Android.</i></p>
 </div>
