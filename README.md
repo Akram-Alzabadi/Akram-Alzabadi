@@ -1,42 +1,32 @@
 <div align="center">
-  <h1>Hi, I'm Akram Hesham Mohiuddin Alzabadi 👋</h1>
+  <h1>Hi there, I'm Akram Hesham Mohiuddin Alzabadi 👋</h1>
   <h3>أكرم هشام محي الدين الزبادي</h3>
-  <p><strong>Flutter &amp; Mobile App Developer | مطور تطبيقات الهاتف المحمول</strong></p>
-  <p>Building responsive, cross-platform mobile applications with Flutter and Dart.</p>
+  <p><b>Flutter &amp; Mobile App Developer | مطور تطبيقات الهواتف الذكية</b></p>
+  <p><i>Building fast, scalable, and user-centric mobile applications for iOS &amp; Android.</i></p>
 </div>
 
 ---
 
-## 👨‍💻 About Me | نبذة عني
+### 👨‍💻 About Me | نبذة عني
+I am a passionate **Flutter &amp; Mobile App Developer** dedicated to transforming ideas into high-performance, cross-platform mobile applications. With a strong foundation in Information Technology, I focus on writing clean, maintainable code, designing smooth **UI/UX** interfaces, and integrating seamless **RESTful APIs** and backend services.
 
-- 📱 Mobile app developer specializing in cross-platform applications for iOS and Android using **Flutter** and **Dart**.
-- 🎨 Focused on clean, responsive **UI/UX design**, maintainable code, and seamless **RESTful API** integrations.
-- 🎓 IT student at **International Malaysian University (IMU), Ibb, Yemen**.
-- 📜 Certified in *Flutter and Dart: Developing iOS, Android, and Mobile Apps* via **Coursera**.
-- 🌍 From Ibb, Yemen, and open to opportunities in mobile development.
+مطور تطبيقات هواتف ذكية متخصص في بناء تطبيقات عالية الأداء لنظامي **Android** و **iOS** باستخدام **Flutter &amp; Dart**. أركز على تقديم تجربة مستخدم سلسة وتصميم واجهات عصرية، مع ربط احترافي للأنظمة الخلفية وقواعد البيانات.
 
-## 🛠️ Tech Stack | التقنيات والأدوات
-
-**Languages**  
-`Dart` `C++` `Java` `Python` `SQL`
-
-**Framework**  
-`Flutter`
-
-**Backend &amp; Services**  
-`Firebase` `REST APIs`
-
-**Tools &amp; Platforms**  
-`Git` `GitHub` `Android Studio` `Visual Studio Code`
-
-## 🌐 Connect With Me | تواصل معي
-
-- 💼 [LinkedIn](https://linkedin.com)
-- 📍 Ibb, Yemen
-- 💻 [GitHub](https://github.com/Akram-Alzabadi)
+- 🎓 **Education:** IT Student at International Malaysian University (IMU) – Ibb, Yemen.
+- 📜 **Certification:** *Flutter and Dart: Developing iOS, Android, and Mobile Apps* – Coursera.
+- 🚀 **Current Focus:** Clean Architecture, State Management (Bloc/Provider), and scalable mobile solutions.
 
 ---
 
-<div align="center">
-  <sub>Flutter Developer • Dart • Cross-Platform Mobile Apps • iOS • Android</sub>
-</div>
+### 🛠️ Tech Stack &amp; Tools | المهارات والتقنيات
+- **Mobile Development:** Flutter, Dart, Android, iOS, Material Design, Responsive UI/UX
+- **Programming Languages:** Dart, Java, C++, Python, SQL
+- **Backend &amp; Databases:** Firebase, RESTful APIs, JSON, SQLite
+- **Tools &amp; Version Control:** Git, GitHub, Android Studio, VS Code, Postman
+
+---
+
+### 🌐 Connect With Me | تواصل معي
+- 💼 **LinkedIn:** [Akram Hesham Mohiuddin Alzabadi](https://www.linkedin.com/in/akram-hesham-mohiuddin-alzabadi-b617a7439/)
+- 💻 **GitHub:** [Akram-Alzabadi](https://github.com/Akram-Alzabadi)
+- 📍 **Location:** Ibb, Yemen
